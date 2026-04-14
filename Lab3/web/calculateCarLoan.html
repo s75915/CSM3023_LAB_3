@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Car Loan Calculator</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <!-- Match title style -->
+    <h2 class="text-center mb-4">Car Loan Calculation</h2>
+
+    <div class="card shadow mx-auto" style="max-width: 500px;">
+        <div class="card-body">
+
+            <form action="processCalculateCarLoan.jsp" method="post">
+
+                <!-- Match section style -->
+                <h5 class="text-primary mb-3">Loan Calculation</h5>
+
+                <!-- Loan Amount -->
+                <div class="mb-3">
+                    <label class="form-label">Loan Amount *</label>
+                    <input type="number" class="form-control" name="amount"
+                           required min="1" step="0.01"
+                           placeholder="Enter loan amount (e.g. 30000)">
+                </div>
+
+                <!-- Period -->
+                <div class="mb-3">
+                    <label class="form-label">Period</label>
+                    <select name="period" class="form-select">
+                        <option value="3">3 years</option>
+                        <option value="4">4 years</option>
+                        <option value="5">5 years</option>
+                        <option value="7">7 years</option>
+                    </select>
+                </div>
+
+                <!-- Buttons (same layout style) -->
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary w-50">Calculate</button>
+                    <button type="reset" class="btn btn-secondary w-50">Reset</button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Footer (same as result page) -->
+    <footer class="text-center mt-4">
+        &copy; 2026 - Syaffiq
+    </footer>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
